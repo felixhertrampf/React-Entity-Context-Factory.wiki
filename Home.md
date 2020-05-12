@@ -31,7 +31,7 @@ export const ProjectList = () => {
     
     // This is how we dispatch calls. The Actions are CREATE, UPDATE, DELETE. The missing R in CRUD is realised by the state context.
     projectDispatch.dispatch({
-        action: CUDReducerActions.ADD,
+        action: CUDReducerActions.CREATE,
         entity: new Project(1, "Project Alpha")
     });
     return (
